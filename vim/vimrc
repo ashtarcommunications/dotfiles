@@ -5,7 +5,7 @@ set nocompatible
 syntax enable
 set guifont=Consolas:h10 	"More readable font
 set background=dark
-colorscheme solarized
+colorscheme selenized
 highlight Normal ctermbg=NONE
 highlight nonText ctermbg=NONE
 
