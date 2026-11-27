@@ -111,7 +111,7 @@ if [[ $- == *i* ]]; then
 fi
 
 download_bc() {
-    /opt/yt-dlp --sleep-interval 20 -x --ignore-errors --audio-format mp3 --add-metadata -o "%(artist)s - %(playlist)s/%(track_number)s - %(track)s.%(ext)s" "$@"
+    /opt/yt-dlp --impersonate firefox --sleep-interval 20 -x --ignore-errors --audio-format mp3 --add-metadata -o "%(artist)s - %(playlist)s/%(track_number)s - %(track)s.%(ext)s" "$@"
 }
 
 download_bc_bulk() {
