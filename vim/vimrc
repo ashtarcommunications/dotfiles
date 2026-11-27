@@ -1,7 +1,7 @@
 "Use VIM settings, not VI - has to be first
 set nocompatible
 
-"Use the Solarized Dark theme and syntax highlighting
+"Use the Selenized Dark theme and syntax highlighting
 syntax enable
 set guifont=Consolas:h10 	"More readable font
 set background=dark
