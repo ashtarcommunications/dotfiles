@@ -3,7 +3,7 @@ set nocompatible
 
 "Use the Selenized Dark theme and syntax highlighting
 syntax enable
-set guifont=Consolas:h10 	"More readable font
+set guifont=JetBrains\ Mono:h10 	"More readable font
 set background=dark
 colorscheme selenized
 highlight Normal ctermbg=NONE
